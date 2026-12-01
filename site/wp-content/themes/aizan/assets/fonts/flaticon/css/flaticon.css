@@ -1,0 +1,148 @@
+@font-face {
+  font-family: "Flaticon";
+  src: url("https://callkom.io/wp-content/themes/aizan/assets/fonts/flaticon/fonts/flaticon.eot");
+  src: url("https://callkom.io/wp-content/themes/aizan/assets/fonts/flaticon/fonts/flaticon.eot#iefix") format("embedded-opentype"),
+       url("https://callkom.io/wp-content/themes/aizan/assets/fonts/flaticon/fonts/flaticon.woff2") format("woff2"),
+       url("https://callkom.io/wp-content/themes/aizan/assets/fonts/flaticon/fonts/flaticon.woff") format("woff"),
+       url("https://callkom.io/wp-content/themes/aizan/assets/fonts/flaticon/fonts/flaticon.ttf") format("truetype"),
+       url("https://callkom.io/wp-content/themes/aizan/assets/fonts/flaticon/fonts/flaticon.svg#flaticon") format("svg");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@media screen and (-webkit-min-device-pixel-ratio:0) {
+  @font-face {
+    font-family: "Flaticon";
+    src: url("https://callkom.io/wp-content/themes/aizan/assets/fonts/flaticon/fonts/flaticon.svg#Flaticon") format("svg");
+  }
+}
+
+[class^="flaticon-"], [class*=" flaticon-"] {
+    display: inline-flex;
+}
+
+[class^="flaticon-"]:before, [class*=" flaticon-"]:before,
+[class^="flaticon-"]:after, [class*=" flaticon-"]:after {   
+  font-family: Flaticon;
+  font-size: inherit;
+  font-style: normal;
+  font-weight: normal;
+}
+
+.flaticon-instagram:before {
+    content: "\f101";
+}
+.flaticon-search:before {
+    content: "\f102";
+}
+.flaticon-facebook:before {
+    content: "\f103";
+}
+.flaticon-twitter:before {
+    content: "\f104";
+}
+.flaticon-pinterest:before {
+    content: "\f105";
+}
+.flaticon-linkedin:before {
+    content: "\f106";
+}
+.flaticon-mail:before {
+    content: "\f107";
+}
+.flaticon-maps-and-flags:before {
+    content: "\f108";
+}
+.flaticon-chat:before {
+    content: "\f109";
+}
+.flaticon-chat-1:before {
+    content: "\f10a";
+}
+.flaticon-chevron:before {
+    content: "\f10b";
+}
+.flaticon-envelope:before {
+    content: "\f10c";
+}
+.flaticon-check:before {
+    content: "\f10d";
+}
+.flaticon-arrow-right:before {
+    content: "\f10e";
+}
+.flaticon-support:before {
+    content: "\f10f";
+}
+.flaticon-solution:before {
+    content: "\f110";
+}
+.flaticon-pricing:before {
+    content: "\f111";
+}
+.flaticon-phone:before {
+    content: "\f112";
+}
+.flaticon-interface:before {
+    content: "\f113";
+}
+.flaticon-infinite:before {
+    content: "\f114";
+}
+.flaticon-image:before {
+    content: "\f115";
+}
+.flaticon-hand:before {
+    content: "\f116";
+}
+.flaticon-grow:before {
+    content: "\f117";
+}
+.flaticon-global:before {
+    content: "\f118";
+}
+.flaticon-faq:before {
+    content: "\f119";
+}
+.flaticon-control:before {
+    content: "\f11a";
+}
+.flaticon-contact:before {
+    content: "\f11b";
+}
+.flaticon-computer:before {
+    content: "\f11c";
+}
+.flaticon-chatbox:before {
+    content: "\f11d";
+}
+.flaticon-chat-2:before {
+    content: "\f11e";
+}
+.flaticon-brain:before {
+    content: "\f11f";
+}
+.flaticon-block:before {
+    content: "\f120";
+}
+.flaticon-benefit:before {
+    content: "\f121";
+}
+.flaticon-bag:before {
+    content: "\f122";
+}
+.flaticon-back:before {
+    content: "\f123";
+}
+.flaticon-about:before {
+    content: "\f124";
+}
+.flaticon-layer:before {
+    content: "\f125";
+}
+.flaticon-cancel:before {
+    content: "\f126";
+}
+.flaticon-star:before {
+    content: "\f127";
+}
